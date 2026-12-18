@@ -35,7 +35,7 @@ This application consolidates every module developed throughout the semester int
 - **Editor:** VS Code
 
 ## Preview
-![Main App Interface](Screenshot_main.png)
+![Main App Interface](Screenshot-main-1.png)
 
 ## How to Run
 1. Clone or download this repository.
